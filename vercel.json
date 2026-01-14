@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/((?!api/).*)", "destination": "/" }
+  ],
+  "functions": {
+    "api/upload.js": {
+      "maxDuration": 60
+    },
+    "api/scan-status.js": {
+      "maxDuration": 30
+    }
+  }
+}
